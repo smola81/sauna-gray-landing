@@ -35,13 +35,13 @@ layout: default
         <span class="dot dot--cool"></span>
         <img class="round-shot" src="{{ '/assets/images/2-screen.png' | relative_url }}?v={{ site.time | date: '%s' }}" alt="Cooling screen with break timer and temperature drop" width="240" height="240" loading="lazy">
         <h3>Cool</h3>
-        <p>Cooling break timer and temperature drop. Buzzes when you're ready for the next round.</p>
+        <p>Cooling break timer and temperature drop, with an on-screen notice after 10&nbsp;min.</p>
       </div>
       <div class="card reveal">
         <span class="dot dot--go"></span>
         <img class="round-shot" src="{{ '/assets/images/4-screen.png' | relative_url }}?v={{ site.time | date: '%s' }}" alt="Session summary screen with rounds, max temperature, average heart rate and calories" width="240" height="240" loading="lazy">
         <h3>Save</h3>
-        <p>Summary of rounds, max temp, average HR and calories. Saves to Garmin Connect and Strava.</p>
+        <p>Summary of rounds, max temp, average HR and estimated calories. Saves to Garmin Connect and Strava as the sport type you choose.</p>
       </div>
     </div>
   </div>
@@ -55,10 +55,10 @@ layout: default
     <div>
       <h2>Safety first</h2>
       <ul class="safety-list">
-        <li>Alerts at 15, 18 and 20 minutes in the sauna</li>
-        <li>Temperature warnings over 80&deg;C and 85&deg;C</li>
-        <li>Heart rate alerts over 140 and 150&nbsp;bpm</li>
-        <li>Vibration and a full-screen alert so you never miss one</li>
+        <li>Full-screen alert with vibration at 15, 18 and 20 minutes in the sauna</li>
+        <li>On-screen reminder every 5 minutes</li>
+        <li>Color-coded zones, red from 85&deg;C and from 140&nbsp;bpm</li>
+        <li>On eTrex Touch, a warning bar replaces the full-screen alert</li>
       </ul>
     </div>
   </div>
@@ -71,32 +71,47 @@ layout: default
       <div class="feature reveal">
         <span class="dot dot--heat"></span>
         <h3>Multi-round tracking</h3>
-        <p>Track complete sauna activities across multiple rounds, with automatic cooling in between.</p>
+        <p>Track complete sauna activities across multiple rounds, with automatic cooling in between. Each round is saved as a lap.</p>
       </div>
       <div class="feature reveal">
         <span class="dot dot--cool"></span>
-        <h3>History of 50 sessions</h3>
-        <p>Look back at duration, max/min temperature and heart rate for your last 50 sessions.</p>
+        <h3>History of 50 rounds</h3>
+        <p>Open any of your last 50 rounds for duration, temperature and heart rate. Add a quick note or delete it.</p>
       </div>
       <div class="feature reveal">
         <img class="round-shot--sm" src="{{ '/assets/images/5-screen.png' | relative_url }}?v={{ site.time | date: '%s' }}" alt="Personal record screen" width="64" height="64" loading="lazy">
         <h3>Personal records</h3>
-        <p>Longest session, most rounds and more, tracked automatically.</p>
+        <p>Longest round, most rounds and more, tracked automatically.</p>
       </div>
       <div class="feature reveal">
         <span class="dot dot--go"></span>
         <h3>GPS location</h3>
-        <p>Automatic GPS capture so your session shows where it happened.</p>
+        <p>Stores your watch's location with the activity, when the watch has one.</p>
       </div>
       <div class="feature reveal">
         <span class="dot dot--gold" style="background:var(--gold)"></span>
-        <h3>Temperature editing</h3>
-        <p>Correct the recorded temperature after a session if a sensor missed it.</p>
+        <h3>Temperature zones</h3>
+        <p>Cool to very hot at a glance, in &deg;C or &deg;F. Shown only when your watch gives the app a temperature reading.</p>
       </div>
       <div class="feature reveal">
         <span class="dot dot--heat"></span>
         <h3>Adaptive layouts</h3>
         <p>Tuned for every supported screen size, from the smallest MIP display to large AMOLED.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="dot dot--cool"></span>
+        <h3>Touch lock for wet screens</h3>
+        <p>Drops and stray taps can't end a round. Your buttons still work. For watches with START and BACK buttons.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="dot dot--go"></span>
+        <h3>Recovery</h3>
+        <p>If the app closes mid-activity, it saves what it can and adds it to your history at the next start.</p>
+      </div>
+      <div class="feature reveal">
+        <span class="dot dot--heat"></span>
+        <h3>Last activity</h3>
+        <p>The home screen shows how many rounds you did last time, and how long ago.</p>
       </div>
     </div>
   </div>
