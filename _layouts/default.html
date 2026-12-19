@@ -83,13 +83,17 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'Intersect
   var input = document.getElementById('device-search');
   if (!input) { return; }
   var groups = document.querySelectorAll('.device-group');
+  // Drops accents, so "fenix" finds "fēnix"
+  function plain(text) {
+    return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
   input.addEventListener('input', function () {
-    var q = input.value.trim().toLowerCase();
+    var q = plain(input.value.trim());
     groups.forEach(function (group) {
       var items = group.querySelectorAll('li');
       var visibleCount = 0;
       items.forEach(function (li) {
-        var match = q === '' || li.textContent.toLowerCase().indexOf(q) !== -1;
+        var match = q === '' || plain(li.textContent).indexOf(q) !== -1;
         li.classList.toggle('is-hidden', !match);
         if (match) { visibleCount++; }
       });
