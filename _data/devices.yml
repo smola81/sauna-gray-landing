@@ -1,15 +1,24 @@
 # Compatible watches, grouped by family. Cross-checked 1:1 against the
 # Connect IQ manifest (SaunaGray/manifest.xml in the sauna-gray app repo,
-# <iq:product id="..."/> entries) — 38 product IDs, 38 names below. Do not
-# add a name here without a matching manifest product id; the previous
-# version of this page listed families (fēnix 6 series, quatix, tactix,
-# D2 Mach 1 Pro, Enduro 2, Mercedes-Benz Venu 2) that were never in the
-# manifest and were removed for that reason.
+# active <iq:product id="..."/> entries) — 41 product IDs, 41 names below.
+# Do not add a name here without a matching manifest product id, and skip
+# products that are commented out there (Forerunner 165, 255 and 265; only
+# the 265S is built). An earlier version of this page listed families
+# (fēnix 6 series, quatix, tactix, D2 Mach 1 Pro, Enduro 2, Mercedes-Benz
+# Venu 2) that were never in the manifest and were removed for that reason.
+- family: D2
+  watches:
+    - D2 Mach 1
+    - D2 Mach 2
+    - D2 Mach 2 Pro
 - family: Descent
   watches:
     - Descent G2
-    - Descent MK3 - 43mm
-    - Descent MK3i - 51mm
+    - Descent Mk3 / Mk3i - 43mm
+    - Descent Mk3i - 51mm
+- family: Enduro
+  watches:
+    - Enduro 3
 - family: epix
   watches:
     - epix (Gen 2)
@@ -34,21 +43,22 @@
     - fēnix 8 Pro
     - fēnix 8 Solar (47mm)
     - fēnix 8 Solar (51mm)
+    - fēnix 9 Pro (47mm)
+    - fēnix E
 - family: Forerunner
   watches:
-    - Forerunner 165
-    - Forerunner 165 Music
-    - Forerunner 255
-    - Forerunner 255 Music
-    - Forerunner 255S
-    - Forerunner 255S Music
-    - Forerunner 265
+    - Forerunner 70
+    - Forerunner 170
+    - Forerunner 170 Music
     - Forerunner 265S
     - Forerunner 570 - 42mm
     - Forerunner 570 - 47mm
     - Forerunner 955 Dual Power
     - Forerunner 965
     - Forerunner 970
+- family: MARQ
+  watches:
+    - MARQ (Gen 3)
 - family: Venu
   watches:
     - Venu 2
